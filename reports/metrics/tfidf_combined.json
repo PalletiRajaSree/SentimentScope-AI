@@ -1,0 +1,71 @@
+{
+    "experiment": "combined_word_character_tfidf",
+    "split_method": "StratifiedGroupKFold",
+    "n_splits": 5,
+    "random_state": 42,
+    "training_size": 20000,
+    "validation_size": 5000,
+    "word_features": 50000,
+    "character_features": 50000,
+    "total_features": 100000,
+    "vectorization_time_seconds": 137.0854573249817,
+    "training_time_seconds": 14.401565313339233,
+    "model": "LinearSVC",
+    "C": 1.0,
+    "accuracy": 0.9062,
+    "macro_precision": 0.9064419792967942,
+    "macro_recall": 0.9062,
+    "macro_f1": 0.9061860367297068,
+    "confusion_matrix": [
+        [
+            2235,
+            265
+        ],
+        [
+            204,
+            2296
+        ]
+    ],
+    "classification_report": {
+        "Negative": {
+            "precision": 0.9163591635916359,
+            "recall": 0.894,
+            "f1-score": 0.9050415063778092,
+            "support": 2500.0
+        },
+        "Positive": {
+            "precision": 0.8965247950019524,
+            "recall": 0.9184,
+            "f1-score": 0.9073305670816044,
+            "support": 2500.0
+        },
+        "accuracy": 0.9062,
+        "macro avg": {
+            "precision": 0.9064419792967942,
+            "recall": 0.9062,
+            "f1-score": 0.9061860367297068,
+            "support": 5000.0
+        },
+        "weighted avg": {
+            "precision": 0.9064419792967943,
+            "recall": 0.9062,
+            "f1-score": 0.9061860367297068,
+            "support": 5000.0
+        }
+    },
+    "word_vectorizer_parameters": {
+        "ngram_range": [
+            1,
+            2
+        ],
+        "max_features": 50000
+    },
+    "character_vectorizer_parameters": {
+        "analyzer": "char",
+        "ngram_range": [
+            3,
+            5
+        ],
+        "max_features": 50000
+    }
+}

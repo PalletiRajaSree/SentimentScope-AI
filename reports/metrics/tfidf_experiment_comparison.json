@@ -1,0 +1,57 @@
+{
+    "comparison": [
+        {
+            "experiment": "Combined Word + Character",
+            "features": 100000,
+            "accuracy": 0.9062,
+            "macro_precision": 0.9064419792967942,
+            "macro_recall": 0.9062,
+            "macro_f1": 0.9061860367297068,
+            "vectorization_time_seconds": 137.0854573249817,
+            "training_time_seconds": 14.401565313339233,
+            "total_time_seconds": 151.48702263832092,
+            "macro_f1_rank": 1
+        },
+        {
+            "experiment": "Baseline Word Uni + Bi",
+            "features": 50000,
+            "accuracy": 0.9046,
+            "macro_precision": 0.9049841841964962,
+            "macro_recall": 0.9046000000000001,
+            "macro_f1": 0.904577369568967,
+            "vectorization_time_seconds": null,
+            "training_time_seconds": 1.319108486175537,
+            "total_time_seconds": null,
+            "macro_f1_rank": 2
+        },
+        {
+            "experiment": "Word Uni + Bi + Trigrams",
+            "features": 50000,
+            "accuracy": 0.9018,
+            "macro_precision": 0.9020553212111819,
+            "macro_recall": 0.9017999999999999,
+            "macro_f1": 0.9017844072925018,
+            "vectorization_time_seconds": 55.72254276275635,
+            "training_time_seconds": 1.0444178581237793,
+            "total_time_seconds": 56.76696062088013,
+            "macro_f1_rank": 3
+        },
+        {
+            "experiment": "Character 3-5 Grams",
+            "features": 50000,
+            "accuracy": 0.8994,
+            "macro_precision": 0.8996379284370744,
+            "macro_recall": 0.8994,
+            "macro_f1": 0.8993850244670416,
+            "vectorization_time_seconds": 96.73397064208984,
+            "training_time_seconds": 9.558968782424927,
+            "total_time_seconds": 106.29293942451477,
+            "macro_f1_rank": 4
+        }
+    ],
+    "best_experiment": "Combined Word + Character",
+    "validation_method": "StratifiedGroupKFold",
+    "training_size": 20000,
+    "validation_size": 5000,
+    "note": "All experiments use the same group-aware validation fold. Baseline vectorization time was not recorded. Repeated comparison on this validation fold is exploratory."
+}

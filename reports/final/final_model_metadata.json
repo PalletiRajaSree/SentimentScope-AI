@@ -1,0 +1,16 @@
+{
+    "model_name": "Combined TF-IDF + Linear SVM",
+    "algorithm": "LinearSVC",
+    "C": 1.0,
+    "max_iter": 5000,
+    "training_samples": 25000,
+    "negative_samples": 12500,
+    "positive_samples": 12500,
+    "word_features": 50000,
+    "character_features": 50000,
+    "total_features": 100000,
+    "vectorization_time_seconds": 133.4116187095642,
+    "training_time_seconds": 16.021682024002075,
+    "random_state": 42,
+    "note": "Model fitted on all original training reviews. Validation metrics from earlier experiments are not training-set performance metrics."
+}

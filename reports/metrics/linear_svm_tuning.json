@@ -1,0 +1,46 @@
+{
+    "selected_parameter": "C",
+    "tested_values": [
+        0.01,
+        0.1,
+        1,
+        10
+    ],
+    "best_C": 1.0,
+    "selection_metric": "macro_f1",
+    "best_validation_macro_f1": 0.904577369568967,
+    "results": [
+        {
+            "C": 0.01,
+            "Accuracy": 0.8684,
+            "Macro Precision": 0.8695923937644586,
+            "Macro Recall": 0.8684000000000001,
+            "Macro F1": 0.8682937710239571,
+            "Training Time (seconds)": 0.37212634086608887
+        },
+        {
+            "C": 0.1,
+            "Accuracy": 0.898,
+            "Macro Precision": 0.8986636314274193,
+            "Macro Recall": 0.898,
+            "Macro F1": 0.8979575340073525,
+            "Training Time (seconds)": 0.29828596115112305
+        },
+        {
+            "C": 1.0,
+            "Accuracy": 0.9046,
+            "Macro Precision": 0.9049841841964962,
+            "Macro Recall": 0.9046000000000001,
+            "Macro F1": 0.904577369568967,
+            "Training Time (seconds)": 0.7799813747406006
+        },
+        {
+            "C": 10.0,
+            "Accuracy": 0.8946,
+            "Macro Precision": 0.894850746017751,
+            "Macro Recall": 0.8946000000000001,
+            "Macro F1": 0.8945832640389988,
+            "Training Time (seconds)": 2.8897504806518555
+        }
+    ]
+}

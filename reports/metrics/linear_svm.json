@@ -1,0 +1,54 @@
+{
+    "model": "Linear Support Vector Machine",
+    "algorithm": "LinearSVC",
+    "parameters": {
+        "C": 1.0,
+        "max_iter": 2000,
+        "random_state": 42
+    },
+    "accuracy": 0.89772,
+    "precision": 0.8998632671117188,
+    "recall": 0.89504,
+    "f1_score": 0.897445153010067,
+    "training_time_seconds": 2.1940861999755725,
+    "confusion_matrix": [
+        [
+            11255,
+            1245
+        ],
+        [
+            1312,
+            11188
+        ]
+    ],
+    "classification_report": {
+        "Negative": {
+            "precision": 0.8955995862178722,
+            "recall": 0.9004,
+            "f1-score": 0.8979933777476363,
+            "support": 12500.0
+        },
+        "Positive": {
+            "precision": 0.8998632671117188,
+            "recall": 0.89504,
+            "f1-score": 0.897445153010067,
+            "support": 12500.0
+        },
+        "accuracy": 0.89772,
+        "macro avg": {
+            "precision": 0.8977314266647956,
+            "recall": 0.89772,
+            "f1-score": 0.8977192653788517,
+            "support": 25000.0
+        },
+        "weighted avg": {
+            "precision": 0.8977314266647954,
+            "recall": 0.89772,
+            "f1-score": 0.8977192653788516,
+            "support": 25000.0
+        }
+    },
+    "training_samples": 25000,
+    "testing_samples": 25000,
+    "feature_count": 50000
+}

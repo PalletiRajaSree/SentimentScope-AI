@@ -1,0 +1,2 @@
+Experiment,Accuracy,Macro Precision,Macro Recall,Macro F1,Training Time (seconds),Total Features
+Combined Word + Character TF-IDF,0.9062,0.9064419792967942,0.9062,0.9061860367297068,14.401565313339233,100000

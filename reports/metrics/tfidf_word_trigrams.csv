@@ -1,0 +1,2 @@
+Experiment,Accuracy,Macro Precision,Macro Recall,Macro F1,Training Time (seconds),Vocabulary Size
+"Word TF-IDF (1, 2, 3)",0.9018,0.9020553212111819,0.9017999999999999,0.9017844072925018,1.0444178581237793,50000

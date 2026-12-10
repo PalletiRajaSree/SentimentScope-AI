@@ -1,0 +1,45 @@
+{
+    "model": "Logistic Regression",
+    "accuracy": 0.8994,
+    "training_time_seconds": 1.28908080002293,
+    "classification_report": {
+        "Negative": {
+            "precision": 0.9029784486237792,
+            "recall": 0.89496,
+            "f1-score": 0.8989513439672144,
+            "support": 12500.0
+        },
+        "Positive": {
+            "precision": 0.8958845452382841,
+            "recall": 0.90384,
+            "f1-score": 0.8998446895782725,
+            "support": 12500.0
+        },
+        "accuracy": 0.8994,
+        "macro avg": {
+            "precision": 0.8994314969310316,
+            "recall": 0.8994,
+            "f1-score": 0.8993980167727434,
+            "support": 25000.0
+        },
+        "weighted avg": {
+            "precision": 0.8994314969310315,
+            "recall": 0.8994,
+            "f1-score": 0.8993980167727434,
+            "support": 25000.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            11187,
+            1313
+        ],
+        [
+            1202,
+            11298
+        ]
+    ],
+    "training_samples": 25000,
+    "testing_samples": 25000,
+    "feature_count": 50000
+}

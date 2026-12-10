@@ -1,0 +1,66 @@
+{
+    "experiment": "character_tfidf_ngrams_3_to_5",
+    "split_method": "StratifiedGroupKFold",
+    "n_splits": 5,
+    "random_state": 42,
+    "training_size": 20000,
+    "validation_size": 5000,
+    "vectorizer_parameters": {
+        "analyzer": "char",
+        "ngram_range": [
+            3,
+            5
+        ],
+        "max_features": 50000,
+        "min_df": 2,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "lowercase": true
+    },
+    "model": "LinearSVC",
+    "C": 1.0,
+    "vocabulary_size": 50000,
+    "vectorization_time_seconds": 96.73397064208984,
+    "training_time_seconds": 9.558968782424927,
+    "accuracy": 0.8994,
+    "macro_precision": 0.8996379284370744,
+    "macro_recall": 0.8994,
+    "macro_f1": 0.8993850244670416,
+    "confusion_matrix": [
+        [
+            2218,
+            282
+        ],
+        [
+            221,
+            2279
+        ]
+    ],
+    "classification_report": {
+        "Negative": {
+            "precision": 0.9093890938909389,
+            "recall": 0.8872,
+            "f1-score": 0.8981575217655395,
+            "support": 2500.0
+        },
+        "Positive": {
+            "precision": 0.8898867629832097,
+            "recall": 0.9116,
+            "f1-score": 0.9006125271685438,
+            "support": 2500.0
+        },
+        "accuracy": 0.8994,
+        "macro avg": {
+            "precision": 0.8996379284370744,
+            "recall": 0.8994,
+            "f1-score": 0.8993850244670416,
+            "support": 5000.0
+        },
+        "weighted avg": {
+            "precision": 0.8996379284370744,
+            "recall": 0.8994,
+            "f1-score": 0.8993850244670417,
+            "support": 5000.0
+        }
+    }
+}

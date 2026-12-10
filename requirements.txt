@@ -11,3 +11,4 @@ uvicorn
 joblib
 python-dotenv
 pytest
+datasets>=5.2,<6

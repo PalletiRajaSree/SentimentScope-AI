@@ -1,0 +1,46 @@
+{
+    "model": "Multinomial Naive Bayes",
+    "accuracy": 0.87216,
+    "training_time_seconds": 0.06355700001586229,
+    "classification_report": {
+        "Negative": {
+            "precision": 0.8587845133425883,
+            "recall": 0.8908,
+            "f1-score": 0.8744993324432577,
+            "support": 12500.0
+        },
+        "Positive": {
+            "precision": 0.8865713810869204,
+            "recall": 0.85352,
+            "f1-score": 0.8697318007662835,
+            "support": 12500.0
+        },
+        "accuracy": 0.87216,
+        "macro avg": {
+            "precision": 0.8726779472147543,
+            "recall": 0.87216,
+            "f1-score": 0.8721155666047706,
+            "support": 25000.0
+        },
+        "weighted avg": {
+            "precision": 0.8726779472147542,
+            "recall": 0.87216,
+            "f1-score": 0.8721155666047707,
+            "support": 25000.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            11135,
+            1365
+        ],
+        [
+            1831,
+            10669
+        ]
+    ],
+    "training_samples": 25000,
+    "testing_samples": 25000,
+    "feature_count": 50000,
+    "alpha": 1.0
+}

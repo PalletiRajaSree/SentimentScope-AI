@@ -1,0 +1,2 @@
+Experiment,Accuracy,Macro Precision,Macro Recall,Macro F1,Training Time (seconds),Vocabulary Size
+Character TF-IDF (3-5),0.8994,0.8996379284370744,0.8994,0.8993850244670416,9.558968782424927,50000

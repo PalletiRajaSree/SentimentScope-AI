@@ -1,26 +1,43 @@
-
 # Python cache
 __pycache__/
 *.py[cod]
+.pytest_cache/
+*.egg-info/
 
 # Virtual environments
 .venv/
 venv/
 
-# Environment variables
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Model files
-*.pkl
-*.joblib
-*.pt
-*.pth
+# Datasets and generated data
+data/
+!data/.gitkeep
+
+# Model artifacts: ignore intermediate models
+models/**/*.joblib
+
+# Keep only the final model artifacts required for prediction
+!models/final/
+!models/final/*.joblib
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated analysis files containing review text
+reports/analysis/*.csv
 
 # Logs and temporary files
 *.log
+*.tmp
 
 # IDE
 .vscode/

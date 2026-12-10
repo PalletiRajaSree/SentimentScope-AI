@@ -1,0 +1,52 @@
+{
+    "model": "Combined TF-IDF + Linear SVM",
+    "evaluation_dataset": "IMDb official test split",
+    "evaluation_note": "Previously accessed benchmark. Exact cleaned-text overlaps with training data were excluded. This is not a pristine independent test because the official test set was inspected during earlier development.",
+    "original_training_size": 25000,
+    "original_test_size": 25000,
+    "excluded_exact_overlaps": 123,
+    "evaluation_size": 24877,
+    "accuracy": 0.9000281384411304,
+    "macro_precision": 0.9000472271894893,
+    "macro_recall": 0.900038347890407,
+    "macro_f1": 0.9000279516998156,
+    "confusion_matrix": [
+        [
+            11212,
+            1193
+        ],
+        [
+            1294,
+            11178
+        ]
+    ],
+    "classification_report": {
+        "Negative": {
+            "precision": 0.896529665760435,
+            "recall": 0.9038291011688835,
+            "f1-score": 0.9001645859258962,
+            "support": 12405.0
+        },
+        "Positive": {
+            "precision": 0.9035647886185434,
+            "recall": 0.8962475946119307,
+            "f1-score": 0.8998913174737351,
+            "support": 12472.0
+        },
+        "accuracy": 0.9000281384411304,
+        "macro avg": {
+            "precision": 0.9000472271894893,
+            "recall": 0.900038347890407,
+            "f1-score": 0.9000279516998156,
+            "support": 24877.0
+        },
+        "weighted avg": {
+            "precision": 0.9000567008646007,
+            "recall": 0.9000281384411304,
+            "f1-score": 0.9000275837095778,
+            "support": 24877.0
+        }
+    },
+    "transformation_time_seconds": 99.72773718833923,
+    "prediction_time_seconds": 0.4514789581298828
+}
