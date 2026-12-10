@@ -1,0 +1,13 @@
+
+numpy
+pandas
+scikit-learn
+nltk
+matplotlib
+plotly
+streamlit
+fastapi
+uvicorn
+joblib
+python-dotenv
+pytest
